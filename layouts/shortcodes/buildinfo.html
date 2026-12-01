@@ -1,12 +1,12 @@
 <pre class="ascii">
-Engine Version:  {{ site.Data.build.engine_version }}
-Engine Platform: {{ site.Data.build.engine_platform }}
-Engine Compile:  {{ site.Data.build.engine_compile }}
-Build Time:      {{ site.Data.build.build_time }}
-Commit:          {{ site.Data.build.commit_short }}
-Branch:          {{ site.Data.build.branch }}
-Actor:           {{ site.Data.build.actor }}
-Runner OS:       {{ site.Data.build.runner_os }}
-Host(Build):     {{ site.Data.build.build_host }}
+Engine Version:  {{ hugo.Data.build.engine_version }}
+Engine Platform: {{ hugo.Data.build.engine_platform }}
+Engine Compile:  {{ hugo.Data.build.engine_compile }}
+Build Time:      {{ hugo.Data.build.build_time }}
+Commit:          {{ hugo.Data.build.commit_short }}
+Branch:          {{ hugo.Data.build.branch }}
+Actor:           {{ hugo.Data.build.actor }}
+Runner OS:       {{ hugo.Data.build.runner_os }}
+Host(Build):     {{ hugo.Data.build.build_host }}
 Host(Runtime):   <span id="runtime-host"></span>
 </pre>
