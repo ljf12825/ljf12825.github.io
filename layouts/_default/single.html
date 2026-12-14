@@ -14,7 +14,7 @@
       {{- $tags := .Params.tags -}}
       {{- if $tags }} &nbsp;|&nbsp; Tags: {{ if reflect.IsSlice $tags }}{{ delimit $tags ", " }}{{ else }}{{ $tags }}{{ end }}{{ end -}}
       <br>
-      {{- with .Params.summary }} Summary: {{ . }}{{ end -}}
+      {{- with .RawSummary }} Summary: {{ . }}{{ end -}}
     </p>
 
     <hr class="article-hr">

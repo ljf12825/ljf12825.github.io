@@ -44,7 +44,7 @@
   
   {{- $pageData := dict 
     "title" .Title 
-    "summary" (or .Params.summary .Summary | plainify) 
+    "summary" (or .RawSummary .Summary | plainify) 
     "tags" $tags 
     "categories" $categories 
     "section" .Section 
