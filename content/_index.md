@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
 ```md
 # Multi-License Declaration
 
-Copyright © 2026 Jeff Lee (ljf12825)
+Copyright © 2027 Jeff Lee (ljf12825)
 
 This repository contains different types of content, each licensed separately.
 
